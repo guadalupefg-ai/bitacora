@@ -1,0 +1,5 @@
+{
+  "name": "Bitácora Editorial Web",
+  "description": "Una transposición digital de alta fidelidad de una bitácora editorial en formato PDF a una experiencia web scrolleable, manteniendo proporciones A4 y diseño original.",
+  "requestFramePermissions": []
+}
